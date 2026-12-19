@@ -1,0 +1,6 @@
+import requests
+import json
+
+# Fetch the chart page to get the assignment ID and chart data
+url = 'https://tds-ga6.ds.study.iitm.ac.in/'
+# Actually, this is handled via an automated agent script that fetches the chart data dynamically.
